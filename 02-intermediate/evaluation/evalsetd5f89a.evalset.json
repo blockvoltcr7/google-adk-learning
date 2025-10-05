@@ -1,0 +1,179 @@
+{
+  "eval_set_id": "evalsetd5f89a",
+  "name": "evalsetd5f89a",
+  "eval_cases": [
+    {
+      "eval_id": "casef97d54",
+      "conversation": [
+        {
+          "invocation_id": "e-73374d7d-45d4-4625-bae8-9f40ab323c7f",
+          "user_content": {
+            "parts": [
+              {
+                "text": "  What's the weather in London?"
+              }
+            ],
+            "role": "user"
+          },
+          "final_response": {
+            "parts": [
+              {
+                "text": "The weather in London is cloudy with a temperature of 15°C.\n"
+              }
+            ],
+            "role": "model"
+          },
+          "intermediate_data": {
+            "invocation_events": [
+              {
+                "author": "WeatherAgent",
+                "content": {
+                  "parts": [
+                    {
+                      "function_call": {
+                        "id": "adk-1c12c9d7-a148-48ad-b4a4-f4d4d38f890f",
+                        "args": {
+                          "location": "London"
+                        },
+                        "name": "get_weather"
+                      }
+                    }
+                  ],
+                  "role": "model"
+                }
+              },
+              {
+                "author": "WeatherAgent",
+                "content": {
+                  "parts": [
+                    {
+                      "function_response": {
+                        "id": "adk-1c12c9d7-a148-48ad-b4a4-f4d4d38f890f",
+                        "name": "get_weather",
+                        "response": {
+                          "status": "success",
+                          "location": "London",
+                          "temp": "15°C",
+                          "condition": "Cloudy"
+                        }
+                      }
+                    }
+                  ],
+                  "role": "user"
+                }
+              }
+            ]
+          },
+          "creation_timestamp": 1759641996.300463
+        },
+        {
+          "invocation_id": "e-b4cfcc07-fa83-459c-b843-9e373a58fa76",
+          "user_content": {
+            "parts": [
+              {
+                "text": "  How about the forecast for tomorrow?"
+              }
+            ],
+            "role": "user"
+          },
+          "final_response": {
+            "parts": [
+              {
+                "text": "Which location are you interested in?\n"
+              }
+            ],
+            "role": "model"
+          },
+          "intermediate_data": {},
+          "creation_timestamp": 1759642042.879293
+        },
+        {
+          "invocation_id": "e-1abdd333-c868-420b-b0cc-b838ee4f7133",
+          "user_content": {
+            "parts": [
+              {
+                "text": "  What's the weather in Atlantis?"
+              }
+            ],
+            "role": "user"
+          },
+          "final_response": {
+            "parts": [
+              {
+                "text": "Weather data is not available for Atlantis.\n"
+              }
+            ],
+            "role": "model"
+          },
+          "intermediate_data": {
+            "invocation_events": [
+              {
+                "author": "WeatherAgent",
+                "content": {
+                  "parts": [
+                    {
+                      "function_call": {
+                        "id": "adk-159df913-901e-476f-87fb-e345a4ab346f",
+                        "args": {
+                          "location": "Atlantis"
+                        },
+                        "name": "get_weather"
+                      }
+                    }
+                  ],
+                  "role": "model"
+                }
+              },
+              {
+                "author": "WeatherAgent",
+                "content": {
+                  "parts": [
+                    {
+                      "function_response": {
+                        "id": "adk-159df913-901e-476f-87fb-e345a4ab346f",
+                        "name": "get_weather",
+                        "response": {
+                          "status": "error",
+                          "message": "Weather data not available for Atlantis"
+                        }
+                      }
+                    }
+                  ],
+                  "role": "user"
+                }
+              }
+            ]
+          },
+          "creation_timestamp": 1759642104.615767
+        },
+        {
+          "invocation_id": "e-c9fdf9ef-472e-451b-9737-b26b2336307e",
+          "user_content": {
+            "parts": [
+              {
+                "text": "  Give me a 10-day forecast for Paris"
+              }
+            ],
+            "role": "user"
+          },
+          "final_response": {
+            "parts": [
+              {
+                "text": "I can only provide forecasts for up to 7 days.\n"
+              }
+            ],
+            "role": "model"
+          },
+          "intermediate_data": {},
+          "creation_timestamp": 1759642129.128945
+        }
+      ],
+      "session_input": {
+        "app_name": "evaluation",
+        "user_id": "user"
+      },
+      "creation_timestamp": 1759642196.838101
+    }
+  ],
+  "creation_timestamp": 1759642155.211079
+}

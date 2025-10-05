@@ -1,0 +1,18 @@
+{
+  "app_name": "evaluation",
+  "user_id": "test_user",
+  "turns": [
+    {
+      "user_content": "What's the weather in London?",
+      "expected_tool_use": [
+        {
+          "name": "get_weather",
+          "args": {
+            "location": "London"
+          }
+        }
+      ],
+      "reference": "The weather in London is Cloudy with a temperature of 15°C"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "evals": [
+    {
+      "name": "weather_conversation",
+      "turns": [
+        {
+          "user_content": "What's the weather in Paris?",
+          "expected_tool_use": [
+            {
+              "name": "get_weather",
+              "args": {"location": "Paris"}
+            }
+          ],
+          "reference": "The weather in Paris is Sunny with a temperature of 18°C"
+        },
+        {
+          "user_content": "How about the forecast?",
+          "expected_tool_use": [
+            {
+              "name": "get_forecast",
+              "args": {"location": "Paris"}
+            }
+          ],
+          "reference": "The 3-day forecast for Paris shows mostly sunny weather"
+        }
+      ]
+    }
+  ]
+}
