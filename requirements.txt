@@ -1,0 +1,22 @@
+# Google Agent Development Kit
+google-adk>=0.2.0
+
+# Google Cloud Dependencies
+google-cloud-aiplatform>=1.70.0
+google-auth>=2.23.0
+
+# Development Tools
+pytest>=7.4.0
+pytest-asyncio>=0.21.0
+
+# Optional: Additional AI/ML tools
+# langchain>=0.1.0
+# litellm>=1.0.0
+
+# Utilities
+python-dotenv>=1.0.0
+pydantic>=2.0.0
+
+# Optional: For advanced examples
+# fastapi>=0.100.0
+# uvicorn>=0.23.0
